@@ -20,6 +20,7 @@
 ## Customers
 
 * [The Real Product Market Fit](http://blog.ycombinator.com/the-real-product-market-fit/)
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Landing Pages
 
