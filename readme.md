@@ -46,6 +46,7 @@
 
 * [How SaaS Startups Should Be Using AdWords](http://www.wordstream.com/blog/ws/2016/06/15/adwords-for-saas-startups)
 * [How to nail the Product Hunt release of your SaaS startup](https://blog.instant.cm/how-to-nail-the-product-hunt-release-of-your-saas-startup-291c8e49aa43)
+* [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 
 ## Sales
 
